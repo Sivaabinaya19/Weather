@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Now</title>
+    <link rel="stylesheet" href="weathers.css">
+    <link rel="stylesheet" href="weather.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="logo">
+                <span>☀</span> Weather Now
+            </div>
+
+            <div class="header-actions">
+                <button id="locationBtn">📍 My Location</button>
+
+                <select id="unitSelect">
+                    <option value="celsius">°C Celsius</option>
+                    <option value="fahrenheit">°F Fahrenheit</option>
+                </select>
+            </div>
+        </header>
+
+        <h1>How's the sky looking today?</h1>
+
+        <div class="search-container">
+            <input type="text" id="cityInput" placeholder="🔍 Search for a place...">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="message"></p>
+
+        <main class="weather-layout">
+
+            <section class="left-section">
+                <div class="current-weather">
+
+                    <div>
+                        <h2 id="cityName">Search for a city</h2>
+                        <p id="currentDate">Weather information will appear here</p>
+                    </div>
+
+                    <div class="temperature">
+                        <span id="weatherIcon">🌤️</span>
+                        <strong id="temperature">--°</strong>
+                    </div>
+
+                    <p id="weatherDescription"></p>
+
+                </div>
+
+                <div class="weather-details">
+
+                    <div class="detail-card">
+                        <p>Feels Like</p>
+                        <h2 id="feelsLike">--°</h2>
+                    </div>
+
+                    <div class="detail-card">
+                        <p>Humidity</p>
+                        <h2 id="humidity">--%</h2>
+                    </div>
+
+                    <div class="detail-card">
+                        <p>Wind</p>
+                        <h2 id="wind">-- km/h</h2>
+                    </div>
+
+                    <div class="detail-card">
+                        <p>Precipitation</p>
+                        <h2 id="precipitation">-- mm</h2>
+                    </div>
+
+                </div>
+
+                <h3 class="section-heading">Daily Forecast</h3>
+
+                <div id="dailyForecast" class="daily-forecast">
+                    <p>Search for a city to see the forecast.</p>
+                </div>
+
+            </section>
+            <section class="hourly-section">
+
+                <div class="hourly-header">
+                    <h3>Hourly Forecast</h3>
+                    <input type="date" id="forecastDate">
+                </div>
+
+                <div id="hourlyForecast" class="hourly-list">
+                    <p>Hourly forecast will appear here.</p>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="weather.js"></script>
+</body>
+
+</html>
